@@ -1,0 +1,7 @@
+PLACEHOLDER - DO NOT SUBMIT THIS TEXT AS REAL SYSTEM OUTPUT.
+
+From the repository root, run:
+
+    STUDENT_NAME="Ehsaas Gupta" ROLL_NUMBER="2601010192" ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt
+
+Then inspect the generated report before committing it.
